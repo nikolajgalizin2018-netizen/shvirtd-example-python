@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-REPO="https://github.com/<ваш-логин>/shvirtd-example-python.git"
+REPO="https://github.com/nikolajgalizin2018-netizen/shvirtd-example-python.git"
 DIR=/opt/shvirtd-example-python
 
 if [ ! -d "$DIR/.git" ]; then
