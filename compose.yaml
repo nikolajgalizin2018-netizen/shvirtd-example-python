@@ -21,6 +21,7 @@ services:
 
   db:
     image: mysql:8
+    command: --mysql-native-password=ON
     restart: always
     environment:
       MYSQL_ROOT_PASSWORD: ${MYSQL_ROOT_PASSWORD}
